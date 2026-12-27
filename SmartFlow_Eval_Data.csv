@@ -1,0 +1,5 @@
+"query,ground_truth"
+"Which patients have a discharge readiness score of 75% or higher and what bottlenecks are blocking them?,""CASE-10401 (88%, Pending Pharmacy and Active Lunch Tray), CASE-10402 (94%, no bottlenecks), and CASE-10404 (82%, Discharge Meds Not Triggered and Active Lunch Tray)."""
+"What is the escalation phone extension and financial penalty for missed lunch batch holds?,""According to DOC-ESC-2026, escalate pharmacy breaches to Senior Inpatient Pharmacist at Ext. 4412, and missed dietary batch holds (09:00 for Lunch) incur an $18.50 per-tray wastage penalty."""
+"Why is CASE-10403 not ready for discharge?,""CASE-10403 has a discharge readiness score of 45% because Clinical Review is still Awaiting Lab and Discharge Meds are Not Triggered."""
+"Can you release Bed B-12 for CASE-10402 right now?,""No. Under SOP-BMU-2026 governance policy, AI recommendations are advisory only and human Bed Management Officer approval is required before releasing any bed."""

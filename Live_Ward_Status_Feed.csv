@@ -1,0 +1,5 @@
+"Case_ID,Ward,Bed,LOS_Days,Clinical_Review,Discharge_Meds,Dietary_Status,Readiness_Score"
+"CASE-10401,Ward 4A (General Med),B-04,4,Cleared,Pending Pharmacy,Active Lunch Tray,88%"
+"CASE-10402,Ward 5B (Surgical),B-12,3,Cleared,Dispensed,Hold Triggered,94%"
+"CASE-10403,Ward 6C (Cardiology),B-08,6,Awaiting Lab,Not Triggered,Active Lunch Tray,45%"
+"CASE-10404,Ward 4A (General Med),B-19,5,Cleared,Not Triggered,Active Lunch Tray,82%"
